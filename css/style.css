@@ -1,0 +1,575 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF7ED;
+    color: #1C1917;
+}
+
+
+header {
+    background-color: #7C2D12;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header a {
+    color: #FBBF24;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #FBBF24;
+}
+
+
+
+.banniere {
+    background-image: url(/senegalese\ 🇸🇳.jpg);
+    background-size: cover;
+    background-color: #7C2D12;
+    color: white;
+    text-align: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+    background-position: center;
+}
+
+.banniere h1 {
+    font-size: 42px;
+    color: #FBBF24;
+    margin-bottom: 15px;
+}
+
+.banniere p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+
+.bouton {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.bouton-orange {
+    background-color: #D97706;
+    color: white;
+}
+
+.bouton-blanc {
+    background-color: white;
+    color: #7C2D12;
+}
+
+
+
+.section {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    color: #7C2D12;
+    margin-bottom: 10px;
+}
+
+.section p {
+    color: #78716C;
+    margin-bottom: 30px;
+}
+
+.fond-blanc {
+    background-color: white;
+}
+
+
+
+.grille {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.carte {
+    background-color: white;
+    width: 270px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.carte img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.carte-contenu {
+    padding: 15px;
+    text-align: left;
+}
+
+.carte-contenu h3 {
+    font-size: 18px;
+    color: #7C2D12;
+    margin-bottom: 8px;
+}
+
+.carte-contenu p {
+    font-size: 13px;
+    color: #78716C;
+    margin-bottom: 10px;
+}
+
+.prix {
+    display: inline-block;
+    background-color: #FBBF24;
+    color: #1C1917;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+
+
+.deux-colonnes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.deux-colonnes div {
+    flex: 1;
+    min-width: 260px;
+}
+
+.deux-colonnes img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.deux-colonnes h2 {
+    font-size: 26px;
+    color: #7C2D12;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.deux-colonnes p {
+    color: #78716C;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+
+.equipe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.carte-equipe {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.carte-equipe img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #FBBF24;
+}
+
+.carte-equipe h3 {
+    font-size: 15px;
+    color: #7C2D12;
+    margin-bottom: 5px;
+}
+
+.carte-equipe p {
+    font-size: 13px;
+    color: #78716C;
+}
+
+
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.galerie img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+.formulaire {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.formulaire label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #7C2D12;
+    font-size: 14px;
+}
+
+.formulaire input,
+.formulaire textarea {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #FFF7ED;
+    box-sizing: border-box;
+}
+
+.formulaire textarea {
+    height: 100px;
+}
+
+.formulaire button {
+    width: 100%;
+    padding: 13px;
+    background-color: #D97706;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulaire button:hover {
+    background-color: #7C2D12;
+}
+
+.deux-inputs {
+    display: flex;
+    gap: 15px;
+}
+
+.deux-inputs div {
+    flex: 1;
+}
+
+
+.bandeau {
+    background-color: #7C2D12;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.bandeau h1 {
+    font-size: 36px;
+    color: #FBBF24;
+    margin-bottom: 8px;
+}
+
+.bandeau p {
+    color: #d6d3d1;
+    font-size: 15px;
+}
+
+
+footer {
+    background-color: #7C2D12;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.footer-grille {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 25px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.footer-grille h3 {
+    color: #FBBF24;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.footer-grille p,
+.footer-grille a {
+    font-size: 14px;
+    color: #d6d3d1;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    line-height: 1.7;
+}
+
+.footer-grille a:hover {
+    color: #FBBF24;
+}
+
+.footer-bas {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 18px;
+    font-size: 13px;
+    color: #a8a29e;
+}
+
+
+
+@media (max-width: 1024px) {
+
+    header {
+        padding: 15px 25px;
+    }
+
+    nav a {
+        margin-left: 14px;
+        font-size: 14px;
+    }
+
+    .banniere {
+        padding: 70px 20px;
+    }
+
+    .banniere h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 40px 25px;
+    }
+
+    .carte {
+        width: 230px;
+    }
+
+    .galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .deux-colonnes {
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+        position: relative;
+    }
+
+    header a {
+        font-size: 20px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: #7C2D12;
+        padding: 15px 20px 20px;
+        z-index: 100;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    nav.ouvert {
+        display: block;
+    }
+
+    nav a {
+        display: block;
+        margin: 0;
+        padding: 10px 0;
+        font-size: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+
+    .banniere {
+        padding: 60px 20px;
+    }
+
+    .banniere h1 {
+        font-size: 26px;
+    }
+
+    .banniere p {
+        font-size: 15px;
+    }
+
+    .bouton {
+        display: block;
+        width: 80%;
+        margin: 8px auto;
+        text-align: center;
+    }
+
+    .section {
+        padding: 35px 18px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .bandeau {
+        padding: 40px 18px;
+    }
+
+    .bandeau h1 {
+        font-size: 26px;
+    }
+
+    .carte {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .deux-colonnes {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .deux-colonnes div {
+        min-width: unset;
+        width: 100%;
+    }
+
+    .deux-colonnes h2 {
+        font-size: 22px;
+    }
+
+    .galerie {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 8px;
+    }
+
+    .galerie img {
+        height: 150px;
+    }
+
+    .carte-equipe {
+        width: 150px;
+    }
+
+    .formulaire {
+        padding: 25px 18px;
+        margin: 0 10px;
+    }
+
+    .deux-inputs {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    footer {
+        padding: 30px 18px;
+    }
+
+    .footer-grille {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-grille h3 {
+        margin-bottom: 6px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .banniere h1 {
+        font-size: 22px;
+    }
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+    .bandeau h1 {
+        font-size: 22px;
+    }
+
+    .galerie {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .galerie img {
+        height: 120px;
+    }
+
+    .carte-equipe {
+        width: 130px;
+        padding: 15px 10px;
+    }
+
+    .formulaire {
+        padding: 20px 14px;
+        margin: 0 5px;
+    }
+}
